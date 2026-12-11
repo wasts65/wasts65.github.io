@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anime World - Registration</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>Anime World Registration</h1>
+
+    <p>
+        Welcome to Anime World! Fill out the form below
+        to tell us a little about your anime interests.
+    </p>
+
+    <form action="registration.html" method="GET">
+
+        <h2>Personal Information</h2>
+
+        <label for="fname">First Name:</label><br>
+        <input type="text" id="fname" name="firstName" required>
+        <br><br>
+
+        <label for="lname">Last Name:</label><br>
+        <input type="text" id="lname" name="lastName" required>
+        <br><br>
+
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" name="email" required>
+        <br><br>
+
+        <h2>Anime Preferences</h2>
+
+        <label for="genre">Favorite Anime Genre:</label><br>
+
+        <select id="genre" name="favoriteGenre">
+            <option value="Action">Action</option>
+            <option value="Adventure">Adventure</option>
+            <option value="Fantasy">Fantasy</option>
+            <option value="Comedy">Comedy</option>
+            <option value="Horror">Horror</option>
+            <option value="Romance">Romance</option>
+        </select>
+
+        <br><br>
+
+        <p>How long have you watched anime?</p>
+
+        <input type="radio" id="beginner"
+        name="experience" value="Beginner">
+
+        <label for="beginner">Less than a year</label>
+        <br>
+
+        <input type="radio" id="intermediate"
+        name="experience" value="Intermediate">
+
+        <label for="intermediate">1-3 years</label>
+        <br>
+
+        <input type="radio" id="experienced"
+        name="experience" value="Experienced">
+
+        <label for="experienced">More than 3 years</label>
+
+        <br><br>
+
+        <p>What types of anime do you enjoy?</p>
+
+        <input type="checkbox" id="fighting"
+        name="interests" value="Fighting">
+
+        <label for="fighting">Fighting</label>
+        <br>
+
+        <input type="checkbox" id="story"
+        name="interests" value="Story">
+
+        <label for="story">Good Storylines</label>
+        <br>
+
+        <input type="checkbox" id="characters"
+        name="interests" value="Characters">
+
+        <label for="characters">Interesting Characters</label>
+        <br>
+
+        <input type="checkbox" id="comedy"
+        name="interests" value="Comedy">
+
+        <label for="comedy">Comedy</label>
+
+        <br><br>
+
+        <h2>Additional Information</h2>
+
+        <label for="comments">
+            Tell us about your favorite anime:
+        </label>
+        <br>
+
+        <textarea id="comments" name="comments"
+        rows="5" cols="40"></textarea>
+
+        <br><br>
+
+        <input type="submit" value="Submit Registration">
+
+    </form>
+
+    <p>
+        <a href="index.html">Return to Home</a>
+    </p>
+
+</body>
+</html>
