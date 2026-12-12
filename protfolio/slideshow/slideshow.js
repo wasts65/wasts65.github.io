@@ -3,19 +3,19 @@ $(document).ready(function() {
     var anime = [
         {
             title: "Solo Leveling",
-            image: "../anime2.jpg",
+            image: "../../fivepages/anime2.jpg",
             description: "An exciting fantasy and action series."
         },
 
         {
             title: "One Piece",
-            image: "../anime3.jpg",
+            image: "../../fivepages/anime3.jpg",
             description: "An adventure about pirates and friendship."
         },
 
         {
             title: "Frieren",
-            image: "../anime4.jpg",
+            image: "../../fivepages/anime4.jpg",
             description: "A fantasy story about memories and time."
         }
     ];
