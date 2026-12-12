@@ -15,7 +15,7 @@ $(document).ready(function() {
 
         {
             title: "Frieren",
-            image: ".././/fivepages/images/anime4.jpg",
+            image: "../../fivepages/images/anime4.jpg",
             description: "A fantasy story about memories and time."
         }
     ];
