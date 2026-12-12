@@ -1,0 +1,33 @@
+.slideshow {
+    text-align: center;
+    background-color: #252b38;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+.slideshow img {
+    width: 100%;
+    max-width: 500px;
+    height: 450px;
+    object-fit: contain;
+}
+
+.slide-buttons {
+    text-align: center;
+    margin: 20px;
+}
+
+.slide-buttons button {
+    padding: 12px 25px;
+    margin: 10px;
+    background-color: #008f95;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.slide-buttons button:hover {
+    background-color: #61dafb;
+    color: #171923;
+}
